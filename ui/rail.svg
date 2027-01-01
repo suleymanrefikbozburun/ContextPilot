@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1000 160" preserveAspectRatio="xMaxYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#eeb683"/><stop offset="1" stop-color="#ffe3aa"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#102f32"/><stop offset=".35" stop-color="#193838"/><stop offset=".72" stop-color="#183a3a" stop-opacity="0"/></linearGradient>
+<g id="car"><rect width="87" height="15" rx="2" fill="#183637"/><path d="M2 2H85" stroke="#e18e55" stroke-width="2"/><path d="M6 7H82" stroke="#ffdb8b" stroke-width="4" stroke-dasharray="6 4"/></g>
+<g id="tree" fill="#132f31"><path d="M0 0l-5 18h2l-6 13h4l-7 14h24L5 31h4L3 18h2Z"/><path d="M0 32v22" stroke="#132f31" stroke-width="3"/></g></defs>
+<rect width="1000" height="160" fill="url(#sky)"/><circle cx="789" cy="56" r="38" fill="#ffedb6"/>
+<path fill="#d88d64" d="M0 0H430L499 37 540 22 575 44 610 35 711 83 746 62 800 85 890 46 970 27 1000 62V160H0Z"/>
+<path fill="#ab6d50" d="M0 0H439L536 69 636 49 700 85 740 76 776 88 879 59 920 31 944 40 1000 10V160H0Z"/>
+<path fill="#596663" d="M0 0H405L526 52 593 60 660 85 760 110 830 87 882 86 1000 34V160H0Z"/>
+<path fill="#304c49" d="M0 0H345L541 76 692 125 824 120 927 86 1000 67V160H0Z"/>
+<path d="M540 117H1000M603 125H992" stroke="#173639" stroke-width="5"/>
+<path d="M620 124v40m57 0v-40m57 0v40m57 0v-40m57 0v40m57 0v-40" stroke="#173639" stroke-width="7"/>
+<use href="#car" x="575" y="100"/><use href="#car" x="664" y="100"/><use href="#car" x="753" y="100"/>
+<path fill="#163336" d="M842 100H885L904 111V115H842Z"/><path stroke="#ffcf80" stroke-width="4" d="M850 107H889"/><path fill="#142e2f" d="M0 60L590 89 757 160H0M820 160L1000 89V160"/>
+<use href="#tree" x="577" y="56"/><use href="#tree" x="557" y="65"/><use href="#tree" x="600" y="80"/><use href="#tree" transform="translate(955 30) scale(1.8)"/><use href="#tree" transform="translate(987 4) scale(2.4)"/><use href="#tree" x="922" y="78"/>
+<path d="M682 29q7 0 9 5 3-5 10-5m-38 11q5 0 7 4 3-4 8-4m31-22q4 0 6 3 2-3 6-3" stroke="#624735" fill="none" stroke-width="1.6"/>
+<rect width="1000" height="160" fill="url(#shade)"/></svg>

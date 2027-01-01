@@ -13,3 +13,8 @@ node_modules/
 __pycache__/
 dist/
 build/
+*.spec
+*.sqlite3*
+*.exe
+ContextPilot.json
+ContextPilot.md
